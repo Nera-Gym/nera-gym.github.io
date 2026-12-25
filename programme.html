@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programme 3 jours — Nera Gym</title>
+<meta name="description" content="Le programme de musculation 3 jours par semaine de Nera Gym : Poussée, Tirage, Jambes, avec séries, répétitions, repos et la règle pour progresser chaque semaine.">
+<meta property="og:title" content="Programme 3 jours — Nera Gym"><meta property="og:image" content="https://nera-gym.github.io/img/01-exercice-3d.webp">
+<meta name="theme-color" content="#000000"><link rel="icon" href="img/icone.png">
+<style>
+@font-face{font-family:M;src:url(fonts/manrope.woff2) format('woff2');font-weight:200 800;font-display:swap}
+*{margin:0;box-sizing:border-box;min-width:0}
+body{background:#000;color:#e9e9ec;font:16px/1.55 M,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+.sv{background:linear-gradient(180deg,#fff 0%,#e6e7ea 55%,#a9acb3 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:18px 0;border-bottom:1px solid #141518}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;text-decoration:none;color:#e9e9ec}
+.logo img{width:34px;height:34px;border-radius:9px}
+.hero{background:radial-gradient(ellipse at 30% 0%,#2c2e34 0%,#0e0f12 60%,#000 90%);padding:44px 0 36px}
+h1{font-size:clamp(38px,9vw,56px);line-height:1.05;font-weight:800}
+.hero p{color:#a7a9b0;font-size:18px;margin-top:14px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:26px}
+.week div{text-align:center;padding:10px 0;border-radius:12px;background:#101114;border:1px solid #1c1d21;font-size:13px;color:#6f7178}
+.week div.on{background:linear-gradient(180deg,#f2f2f5,#b9b9c0);color:#000;font-weight:800;border:0}
+.week b{display:block;font-size:10px;letter-spacing:-.3px;font-weight:700;margin-top:2px}
+.rule{margin:28px 0;padding:22px;border-radius:22px;background:#0e0f12;border:1px solid #232429}
+.rule h2{font-size:24px} .rule p{color:#b8bac0;margin-top:8px}
+.steps{display:grid;gap:8px;margin-top:14px}
+.steps div{display:flex;justify-content:space-between;padding:12px 16px;border-radius:14px;background:#15161a;font-weight:700}
+.steps span{color:#9fa1a8;font-weight:600}
+.day{margin:22px 0;border-radius:22px;background:#0b0c0e;border:1px solid #1e1f23;overflow:hidden}
+.dh{padding:20px 20px 12px} .dn{font-size:13px;color:#8d8f96;font-weight:700}
+.dh h2{font-size:32px;line-height:1.1} .dh p{color:#9a9ca3;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:12px;color:#7d7f86;font-weight:700;padding:8px 10px;border-bottom:1px solid #1e1f23}
+td{padding:12px 10px;border-bottom:1px solid #15161a} td:first-child,th:first-child{padding-left:20px}
+td:not(:first-child){white-space:nowrap;color:#c9cbd1} tr:last-child td{border-bottom:0}
+@media(max-width:520px){thead{display:none}tr{display:grid;grid-template-columns:repeat(3,auto);gap:2px 14px;padding:12px 20px;border-bottom:1px solid #15161a}td{padding:0;border:0;font-size:14px}td:first-child{grid-column:1/-1;font-weight:700;font-size:16px;color:#fff;padding:0}td:nth-child(2)::after{content:" séries"}td:nth-child(3)::after{content:" rép."}td:nth-child(4)::before{content:"repos "}}
+.tips{display:grid;gap:10px;margin:28px 0}
+.tips div{padding:16px 18px;border-radius:16px;background:#0e0f12;border:1px solid #1e1f23;color:#b8bac0}
+.tips b{color:#fff}
+.app{margin:34px 0;padding:26px;border-radius:24px;background:radial-gradient(ellipse at 20% 0%,#2c2e34,#0e0f12 70%);border:1px solid #2a2b30;text-align:center}
+.app h2{font-size:28px;line-height:1.15} .app p{color:#a7a9b0;margin:10px 0 18px}
+.btn{display:inline-block;padding:15px 26px;border-radius:99px;background:linear-gradient(180deg,#f4f4f7,#b5b6bd);color:#000;font-weight:800;text-decoration:none}
+footer{color:#6f7178;font-size:13px;padding:10px 0 40px} footer a{color:#9a9ca3}
+</style></head><body>
+<header><div class="wrap"><div class="logo"><img src="img/icone.png" alt="">NERA GYM</div></div></header>
+<div class="hero"><div class="wrap">
+<h1 class="sv">Le programme 3 jours</h1>
+<p>Poussée, Tirage, Jambes. 3 séances par semaine, environ 1 heure chacune. Pour progresser chaque semaine, que tu débutes ou que tu stagnes.</p>
+<div class="week"><div class="on">Lun<b>Poussée</b></div><div>Mar</div><div class="on">Mer<b>Tirage</b></div><div>Jeu</div><div class="on">Ven<b>Jambes</b></div><div>Sam</div><div>Dim</div></div>
+</div></div>
+<main class="wrap">
+<section class="rule"><h2 class="sv">La règle pour progresser</h2>
+<p>Garde la même charge tant que tu n'atteins pas le haut de la fourchette sur toutes les séries. Ensuite, ajoute un peu de poids : +2,5 kg pour le haut du corps, +5 kg pour les jambes.</p>
+<div class="steps"><div>Semaine 1<span>60 kg : 8, 7, 7, 6</span></div><div>Semaine 2<span>60 kg : 8, 8, 7, 7</span></div><div>Semaine 3<span>60 kg : 8, 8, 8, 8 ✓</span></div><div>Semaine 4<span>62,5 kg : 7, 6, 6, 6</span></div></div></section>
+<section class="day"><div class="dh"><span class="dn">Jour 1</span><h2 class="sv">Poussée</h2><p>Pectoraux, épaules, triceps</p></div>
+<table><thead><tr><th>Exercice</th><th>Séries</th><th>Répétitions</th><th>Repos</th></tr></thead><tbody><tr><td>Développé couché</td><td>4</td><td>6 à 8</td><td>2 à 3 min</td></tr><tr><td>Développé incliné haltères</td><td>3</td><td>8 à 10</td><td>2 min</td></tr><tr><td>Développé militaire</td><td>3</td><td>8 à 10</td><td>2 min</td></tr><tr><td>Élévations latérales</td><td>3</td><td>12 à 15</td><td>1 min</td></tr><tr><td>Extension triceps à la poulie</td><td>3</td><td>10 à 12</td><td>1 min</td></tr></tbody></table></section><section class="day"><div class="dh"><span class="dn">Jour 2</span><h2 class="sv">Tirage</h2><p>Dos, arrière d'épaules, biceps</p></div>
+<table><thead><tr><th>Exercice</th><th>Séries</th><th>Répétitions</th><th>Repos</th></tr></thead><tbody><tr><td>Tractions (ou tirage vertical)</td><td>4</td><td>6 à 10</td><td>2 à 3 min</td></tr><tr><td>Rowing barre</td><td>3</td><td>8 à 10</td><td>2 min</td></tr><tr><td>Tirage horizontal à la poulie</td><td>3</td><td>10 à 12</td><td>1 min 30</td></tr><tr><td>Oiseau (arrière d'épaules)</td><td>3</td><td>12 à 15</td><td>1 min</td></tr><tr><td>Curl barre</td><td>3</td><td>10 à 12</td><td>1 min</td></tr></tbody></table></section><section class="day"><div class="dh"><span class="dn">Jour 3</span><h2 class="sv">Jambes</h2><p>Quadriceps, ischios, fessiers, mollets</p></div>
+<table><thead><tr><th>Exercice</th><th>Séries</th><th>Répétitions</th><th>Repos</th></tr></thead><tbody><tr><td>Squat</td><td>4</td><td>6 à 8</td><td>2 à 3 min</td></tr><tr><td>Soulevé de terre roumain</td><td>3</td><td>8 à 10</td><td>2 min</td></tr><tr><td>Presse à cuisses</td><td>3</td><td>10 à 12</td><td>1 min 30</td></tr><tr><td>Leg curl allongé</td><td>3</td><td>10 à 12</td><td>1 min</td></tr><tr><td>Mollets debout</td><td>4</td><td>12 à 15</td><td>1 min</td></tr></tbody></table></section>
+<section class="tips">
+<div><b>Échauffement :</b> 5 minutes de cardio léger, puis 2 séries légères du premier exercice avant les séries de travail.</div>
+<div><b>La bonne charge :</b> la dernière répétition de chaque série doit être difficile, mais faite proprement. Garde 1 ou 2 répétitions en réserve.</div>
+<div><b>Tu stagnes 2 semaines de suite ?</b> Baisse la charge de 10 %, puis remonte petit à petit.</div>
+<div><b>Récupération :</b> au moins un jour de repos entre deux séances, et dors 7 à 9 heures.</div>
+</section>
+<section class="app"><h2 class="sv">Suis ce programme dans Nera Gym</h2>
+<p>Tes charges notées à chaque série, tes records, tes semaines d'affilée et chaque exercice en 3D.</p>
+<a class="btn" href="https://apps.apple.com/app/id6849023300">Télécharger sur l'App Store</a></section>
+<footer>Ce programme est un conseil général d'entraînement, pas un avis médical. En cas de douleur ou de problème de santé, demande l'avis d'un médecin.<br><br><a href="mentions.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a></footer>
+</main></body></html>
